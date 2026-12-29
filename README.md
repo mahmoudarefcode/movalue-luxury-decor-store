@@ -10,7 +10,7 @@ The project features a refined dark and gold visual identity, responsive layouts
 
 ## Live Demo
 
-"View Live Website" ([YOUR_LIVE_WEBSITE_URL](https://mahmoudarefcode.github.io/movalue-luxury-decor-store/))
+[View Live Website](https://mahmoudarefcode.github.io/movalue-luxury-decor-store/)
 
 ## Screenshots
 
